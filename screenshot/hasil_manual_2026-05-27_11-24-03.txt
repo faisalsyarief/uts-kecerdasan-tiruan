@@ -1,0 +1,38 @@
+HASIL PERHITUNGAN FUZZY: manual
+==================================================
+Income              : 5000000
+Jumlah Keluarga     : 2
+Income Normalisasi  : 300000
+Keluarga Normalisasi: 2
+Nilai Prioritas     : 13.33
+Kategori            : PRIORITAS RENDAH
+
+METRIK FUZZY
+--------------------------------------------------
+Derajat keanggotaan income:
+- low       : 0.0000
+- medium    : 0.0000
+- high      : 1.0000
+Derajat keanggotaan family:
+- small     : 0.3333
+- medium    : 0.0000
+- large     : 0.0000
+Kekuatan aktivasi rule:
+- rule1_low_large_to_high       : 0.0000
+- rule2_low_medium_to_high      : 0.0000
+- rule2b_low_small_to_medium    : 0.0000
+- rule3_medium_medium_to_medium : 0.0000
+- rule3b_medium_small_to_low    : 0.0000
+- rule3c_medium_large_to_high   : 0.0000
+- rule4_high_to_low             : 1.0000
+Derajat keanggotaan output priority:
+- low       : 0.6667
+- medium    : 0.0000
+- high      : 0.0000
+Label dominan income            : high
+Label dominan family            : small
+Label dominan output priority   : low
+
+Catatan:
+- Pada fuzzy, metrik yang umum untuk satu proses inferensi adalah derajat keanggotaan, kekuatan rule, dan hasil defuzzifikasi.
+- Metrik seperti akurasi, precision, recall, dan F1 baru relevan jika tersedia data label ground truth untuk evaluasi banyak sampel.
